@@ -1,0 +1,13 @@
+{
+  "project": "VisionZoom Pro",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "settings": {
+    "zoom_width": 1280,
+    "zoom_height": 720,
+    "edge_damping": 0.8,
+    "max_speed": 160,
+    "smoothness": 1.0,
+    "zoom_time": 300
+  }
+}
