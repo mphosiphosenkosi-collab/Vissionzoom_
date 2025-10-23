@@ -1,6 +1,5 @@
 """
 VisionZoom Pro - Advanced Mouse Tracking for OBS
-Created by [Your Name]
 Professional zoom and tracking utility for content creators
 """
 import json
@@ -354,4 +353,5 @@ if not OBS_AVAILABLE:
         print("4. Configure settings and assign hotkeys")
 
     if __name__ == "__main__":
+
         main()
